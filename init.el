@@ -24,11 +24,13 @@
 (straight-use-package 'zenburn-theme)
 
 (load-file "~/.emacs.d/config/theme.el")  
-(load-file "~/.emacs.d/config/bazel.el")
 (load-file "~/.emacs.d/config/interface.el")
 (load-file "~/.emacs.d/config/helm_conf.el")
+(load-file "~/.emacs.d/config/bazel.el")
 
 (use-package magit
+  :straight t)
+(use-package yasnippet
   :straight t)
 
 (setq-default dired-listing-switches "-alh")

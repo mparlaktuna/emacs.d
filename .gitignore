@@ -1,4 +1,6 @@
 /epkgs/
+/straight
+/eln-cache
 /elpa
 recentf
 /slime
